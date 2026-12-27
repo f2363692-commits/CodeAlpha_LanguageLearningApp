@@ -1,0 +1,11 @@
+{
+  "db_file": "linguaflow.db",
+  "schema_version": 5,
+  "sha256": "d2c6d5812c3d1cb55eb3abdc7bc54c43fb025615165a3916517b5cfc918a678a",
+  "size_bytes": 35155968,
+  "entries_count": 93546,
+  "senses_count": 110400,
+  "examples_count": 41856,
+  "word_forms_count": 92437,
+  "phrasal_verbs_count": 346
+}
